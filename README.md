@@ -264,6 +264,9 @@ Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## OUTPUT:
 <img width="1347" height="726" alt="image" src="https://github.com/user-attachments/assets/07de8c32-8415-47ac-b5f7-bab35e78f852" />
+<img width="862" height="322" alt="Screenshot 2026-12-05 090709" src="https://github.com/user-attachments/assets/433d197f-ce99-4e83-b7c5-c302d4b1b3e1" />
+
+
 
 
 
